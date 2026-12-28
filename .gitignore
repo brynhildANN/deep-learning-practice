@@ -1,0 +1,25 @@
+# 仓库仅上传实验相关代码，图片、报告、数据和运行结果保留在本地
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/plots.py
+!/finish5.sh
+!/HW4/
+!/HW5/
+!/expanded/
+
+/HW4/*
+!/HW4/*.py
+!/HW4/*.sh
+!/HW4/HW4.ipynb
+
+/HW5/*
+!/HW5/*.py
+!/HW5/*.sh
+!/HW5/HW5.ipynb
+
+/expanded/*
+!/expanded/HW5/
+/expanded/HW5/*
+!/expanded/HW5/*.py
